@@ -1,0 +1,80 @@
+body {
+  font-family: 'Arial', sans-serif;
+  background-image: url('https://i.imgur.com/NMbWXIi.png'); /* pixel grass BG */
+  background-size: cover;
+  background-repeat: repeat;
+  text-align: center;
+  padding: 20px;
+  color: white;
+  min-height: 100vh;
+}
+
+h1, button {
+  font-family: 'Press Start 2P', monospace;
+}
+
+h1 {
+  margin-bottom: 20px;
+  font-size: 16px;
+  text-shadow: 1px 1px 2px black;
+}
+
+button {
+  padding: 12px 24px;
+  font-size: 10px;
+  background-color: #ffcb05;
+  color: black;
+  border: 3px solid #3b4cca;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+button:hover {
+  background-color: #3b4cca;
+  color: #fff;
+  box-shadow: 0 0 10px #3b4cca;
+}
+
+#results {
+  max-width: 360px;
+  margin: 20px auto;
+  padding: 20px;
+  background-color: rgba(0, 0, 0, 0.75);
+  border-radius: 12px;
+  box-shadow: 0 0 12px black;
+}
+
+#pokemonImage {
+  max-width: 100%;
+  height: auto;
+  margin: 10px 0;
+}
+
+#pokemonName {
+  font-size: 18px;
+  margin-bottom: 10px;
+  text-transform: capitalize;
+}
+
+#pokemonDescription,
+#yodaDescription {
+  font-size: 12px;
+  padding: 5px 10px;
+  margin: 10px 0;
+  background: #fffde7;
+  color: black;
+  border-radius: 8px;
+  font-family: monospace;
+}
+
+@media (max-width: 320px) {
+  h1 {
+    font-size: 14px;
+  }
+
+  button {
+    font-size: 8px;
+    padding: 10px 20px;
+  }
+}
